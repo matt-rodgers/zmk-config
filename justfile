@@ -22,3 +22,6 @@ enter_container:
 
 build:
     {{container_cmd}} /bin/bash -c "cd app && {{build_cmd}}"
+
+clean:
+    rm -rf ../zmk/app/build
